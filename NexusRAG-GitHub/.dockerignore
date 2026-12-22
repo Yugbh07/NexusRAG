@@ -29,3 +29,6 @@ logs/*.log
 .idea/
 .DS_Store
 Thumbs.db
+
+data/storage/
+data/index/

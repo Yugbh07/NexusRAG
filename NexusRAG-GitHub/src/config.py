@@ -47,8 +47,8 @@ SIMILARITY_THRESHOLD_MINIMUM = float(os.getenv("SIMILARITY_THRESHOLD_MINIMUM", 0
 
 # LLM / Gemini Settings
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY", "")
-DEFAULT_GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
-FALLBACK_GEMINI_MODEL = "gemini-1.5-flash"
+DEFAULT_GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+FALLBACK_GEMINI_MODEL = "gemini-3.5-flash"
 MAX_OUTPUT_TOKENS = int(os.getenv("MAX_OUTPUT_TOKENS", 1024))
 TEMPERATURE = float(os.getenv("TEMPERATURE", 0.2))
 
@@ -57,3 +57,8 @@ STORAGE_BACKEND = os.getenv("STORAGE_BACKEND", "local").lower()  # 'local' or 'g
 GCS_BUCKET_NAME = os.getenv("GCS_BUCKET_NAME", "")
 GCP_PROJECT_ID = os.getenv("GCP_PROJECT_ID", "")
 GCP_REGION = os.getenv("GCP_REGION", "asia-south1")
+
+# Redis Cache Settings
+REDIS_HOST = os.getenv("REDIS_HOST", "localhost")
+REDIS_PORT = int(os.getenv("REDIS_PORT", 6379))
+REDIS_TTL = int(os.getenv("REDIS_TTL", 3600))
